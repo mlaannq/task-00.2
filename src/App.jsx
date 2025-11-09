@@ -292,7 +292,7 @@ export default function Game() {
           <h1 style={{ textAlign: 'center', color: '#333' }}>Крестики-Нолики</h1>
         </div>
 
-        {/*игровое поле */}
+        {/*игровое поле*/}
         <div className="game-board" style={{ display: 'flex', justifyContent: 'center', marginBottom: '30px' }}>
           <Board
             xIsNext={xIsNext}
